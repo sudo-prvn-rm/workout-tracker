@@ -1,7 +1,7 @@
 {
   "name": "workout-tracker",
-  "version": "2.0.0",
-  "description": "45-Day Total Transformation: Muscle & Brain Mastery (Nov 17 - Dec 31, 2026)",
+  "version": "3.0.0",
+  "description": "91-Day Gym & Aesthetic Transformation Tracker (Dec 1, 2026 - Mar 1, 2027)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -9,11 +9,9 @@
   },
   "keywords": [
     "workout-tracker",
-    "calisthenics",
-    "dumbbells",
-    "brain-mastery",
-    "overthinking-control",
-    "high-iq",
+    "gym",
+    "hypertrophy",
+    "aesthetics",
     "fitness",
     "nutrition"
   ],
