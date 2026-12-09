@@ -996,10 +996,11 @@ html_template = r'''<!DOCTYPE html>
 
         <!-- Status Filter -->
         <div class="tabs-group" id="statusTabs">
-          <button class="tab-btn active" onclick="setStatusFilter('all')">All Status</button>
-          <button class="tab-btn" onclick="setStatusFilter('pending')">Pending</button>
-          <button class="tab-btn" onclick="setStatusFilter('completed')">Completed</button>
-          <button class="tab-btn" onclick="setStatusFilter('skipped')">Skipped</button>
+          <button class="tab-btn active" data-status="all" onclick="setStatusFilter('all')">From Today</button>
+          <button class="tab-btn" data-status="pending" onclick="setStatusFilter('pending')">Pending</button>
+          <button class="tab-btn" data-status="completed" onclick="setStatusFilter('completed')">Completed</button>
+          <button class="tab-btn" data-status="skipped" onclick="setStatusFilter('skipped')">Skipped</button>
+          <button class="tab-btn" data-status="gone" onclick="setStatusFilter('gone')">Past / Gone</button>
         </div>
       </div>
     </div>
@@ -1408,12 +1409,14 @@ html_template = r'''<!DOCTYPE html>
         if (activeBodyFilter !== 'all' && eff.bodyPart.toLowerCase() !== activeBodyFilter.toLowerCase()) return false;
 
         const stats = getDayStats(calDay);
+        if (activeStatusFilter === 'all' && calDay.day < todayNum) return false;
+        if (activeStatusFilter === 'pending' && (calDay.day < todayNum || stats.isFullyDone)) return false;
         if (activeStatusFilter === 'completed' && !stats.isFullyDone) return false;
-        if (activeStatusFilter === 'pending' && stats.isFullyDone) return false;
         if (activeStatusFilter === 'skipped') {
           if (calDay.day >= todayNum) return false;
           if (getDaySkippedWorkouts(calDay) === 0) return false;
         }
+        if (activeStatusFilter === 'gone' && calDay.day >= todayNum) return false;
 
         if (searchQuery) {
           const q = searchQuery.toLowerCase();
@@ -1598,7 +1601,7 @@ html_template = r'''<!DOCTYPE html>
     function setStatusFilter(status) {
       activeStatusFilter = status;
       document.querySelectorAll('#statusTabs .tab-btn').forEach(b => {
-        b.classList.toggle('active', b.textContent.toLowerCase() === status.toLowerCase() || (status === 'all' && b.textContent.includes('All')));
+        b.classList.toggle('active', b.dataset.status === status);
       });
       renderDaysGrid();
     }
