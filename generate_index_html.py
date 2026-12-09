@@ -1,3 +1,4 @@
+import base64
 import json
 from pathlib import Path
 
@@ -1040,7 +1041,8 @@ html_template = r'''<!DOCTYPE html>
     // ════════════════════════════════════════════════════════════════════
     // REAL EQUIPMENT PHOTO MAP (Local assets/equipment/*.jpg + SVG fallback)
     // ════════════════════════════════════════════════════════════════════
-    function getEquipmentImg(eqId) {
+        const EQUIPMENT_IMAGES = __EQUIPMENT_IMAGES__;
+        function getEquipmentImg(eqId) {
       const imgMap = {
         treadmill: 'treadmill.jpg',
         elliptical: 'elliptical.jpg',
@@ -1068,7 +1070,8 @@ html_template = r'''<!DOCTYPE html>
         pullup_bar: 'pullup_bar.jpg',
         preacher_curl_bench: 'preacher_curl_bench.jpg'
       };
-      return 'assets/equipment/' + (imgMap[eqId] || 'dumbbells.jpg');
+      const file = imgMap[eqId] || 'dumbbells.jpg';
+      return EQUIPMENT_IMAGES[file] || ('assets/equipment/' + file);
     }
 
     function renderEquipmentThumb(eqId, eqLabel) {
@@ -1681,8 +1684,16 @@ html_template = r'''<!DOCTYPE html>
 </html>
 '''
 
+eq_dir = BASE_DIR / 'assets' / 'equipment'
+eq_images = {}
+if eq_dir.exists():
+    for img_path in sorted(eq_dir.glob('*.jpg')):
+        b64 = base64.b64encode(img_path.read_bytes()).decode('ascii')
+        eq_images[img_path.name] = f"data:image/jpeg;base64,{b64}"
+
 inline_block = f"""  <!-- LOAD WORKOUT DATA -->\n  <!-- INLINE 91-DAY GYM TRANSFORMATION DATA (Self-Contained) -->\n  <script>\n    const WORKOUT_PLAN = {workout_plan_json};\n    const EQUIPMENT_INVENTORY = {eq_json};\n    if (typeof window !== 'undefined') {{ window.WORKOUT_PLAN = WORKOUT_PLAN; window.EQUIPMENT_INVENTORY = EQUIPMENT_INVENTORY; }}\n  </script>"""
 final_html = html_template.replace('  <!-- LOAD WORKOUT DATA -->\n  <script src="workout_data.js"></script>', inline_block, 1)
+final_html = final_html.replace('__EQUIPMENT_IMAGES__', json.dumps(eq_images), 1)
 
 with open(BASE_DIR / 'index.html', 'w') as f:
     f.write(final_html)
