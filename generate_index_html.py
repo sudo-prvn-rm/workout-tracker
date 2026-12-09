@@ -1,9 +1,13 @@
 import json
+from pathlib import Path
 
-with open('/home/praveen/personal-projects/workout-tracker/workout_plan.json') as f_plan:
+BASE_DIR = Path(__file__).resolve().parent
+
+# Read the generated workout plan
+with open(BASE_DIR / 'workout_plan.json') as f_plan:
     workout_plan_json = f_plan.read().strip()
 
-with open('/home/praveen/personal-projects/workout-tracker/workout_data.js') as f_js:
+with open(BASE_DIR / 'workout_data.js') as f_js:
     js_text = f_js.read()
 
 # Extract EQUIPMENT_INVENTORY from workout_data.js or load cleanly
@@ -1680,7 +1684,7 @@ html_template = r'''<!DOCTYPE html>
 inline_block = f"""  <!-- LOAD WORKOUT DATA -->\n  <!-- INLINE 91-DAY GYM TRANSFORMATION DATA (Self-Contained) -->\n  <script>\n    const WORKOUT_PLAN = {workout_plan_json};\n    const EQUIPMENT_INVENTORY = {eq_json};\n    if (typeof window !== 'undefined') {{ window.WORKOUT_PLAN = WORKOUT_PLAN; window.EQUIPMENT_INVENTORY = EQUIPMENT_INVENTORY; }}\n  </script>"""
 final_html = html_template.replace('  <!-- LOAD WORKOUT DATA -->\n  <script src="workout_data.js"></script>', inline_block, 1)
 
-with open('/home/praveen/personal-projects/workout-tracker/index.html', 'w') as f:
+with open(BASE_DIR / 'index.html', 'w') as f:
     f.write(final_html)
 
 print("Generated index.html successfully with inlined 91-day gym dataset & equipment inventory!")

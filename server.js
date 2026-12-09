@@ -146,7 +146,10 @@ const server = http.createServer(async (req, res) => {
       '.json': 'application/json; charset=utf-8',
       '.css': 'text/css; charset=utf-8',
       '.md': 'text/markdown; charset=utf-8',
-      '.svg': 'image/svg+xml'
+      '.svg': 'image/svg+xml',
+      '.jpg': 'image/jpeg',
+      '.jpeg': 'image/jpeg',
+      '.png': 'image/png'
     };
     const contentType = mimeTypes[ext] || 'application/octet-stream';
     res.writeHead(200, { 'Content-Type': contentType });

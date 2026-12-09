@@ -1,6 +1,9 @@
 import json
+from pathlib import Path
 
-with open('/home/praveen/personal-projects/workout-tracker/workout_plan.json') as f:
+BASE_DIR = Path(__file__).resolve().parent
+
+with open(BASE_DIR / 'workout_plan.json') as f:
     plan = json.load(f)
 
 lines = []
@@ -38,7 +41,7 @@ for day in plan:
     lines.append(f"- **Target Protein**: {n['estProtein']}\n")
     lines.append("---\n")
 
-with open('/home/praveen/personal-projects/workout-tracker/curriculum.md', 'w') as f:
+with open(BASE_DIR / 'curriculum.md', 'w') as f:
     f.write("\n".join(lines))
 
 print("Generated curriculum.md successfully!")

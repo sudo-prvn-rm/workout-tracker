@@ -1,5 +1,8 @@
 import datetime
 import json
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
 
 start_date = datetime.date(2026, 12, 1)  # Tuesday
 end_date = datetime.date(2027, 3, 1)     # Monday
@@ -531,11 +534,11 @@ print(f"Generated {len(days_data)} days successfully!")
 
 # Write to workout_data.js
 js_content = f"// 91-Day Gym & PG Nutrition Transformation Dataset (Dec 1, 2026 to Mar 1, 2027)\nconst WORKOUT_PLAN = {json.dumps(days_data, indent=2)};\nconst EQUIPMENT_INVENTORY = {json.dumps(EQUIPMENT_INVENTORY, indent=2)};\n"
-with open("/home/praveen/personal-projects/workout-tracker/workout_data.js", "w") as f:
+with open(BASE_DIR / "workout_data.js", "w") as f:
     f.write(js_content)
 
 # Write to workout_plan.json
-with open("/home/praveen/personal-projects/workout-tracker/workout_plan.json", "w") as f:
+with open(BASE_DIR / "workout_plan.json", "w") as f:
     json.dump(days_data, f, indent=2)
 
 print("Saved workout_data.js and workout_plan.json!")
