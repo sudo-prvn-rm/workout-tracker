@@ -20,8 +20,8 @@ html_template = r'''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>91-Day Gym & Aesthetic Transformation · Dec 1, 2026 – Mar 1, 2027</title>
-  <meta name="description" content="91-Day Gym Transformation Tracker (Dec 1, 2026 - Mar 1, 2027). Morning-only gym split, 24-piece equipment visuals, verified form videos, and daily PG nutrition." />
+  <title>59-Day Gym & Aesthetic Transformation · Jan 1, 2027 – Feb 28, 2027</title>
+  <meta name="description" content="59-Day Gym Transformation Tracker (Jan 1, 2027 - Feb 28, 2027). Morning-only gym split, 24-piece equipment visuals, verified form videos, and daily PG nutrition." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏋️</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -683,7 +683,7 @@ html_template = r'''<!DOCTYPE html>
       pointer-events: none;
     }
 
-    /* ─── 91 DAYS LIST ─── */
+    /* ─── 59 DAYS LIST ─── */
     .days-grid {
       display: flex;
       flex-direction: column;
@@ -901,8 +901,8 @@ html_template = r'''<!DOCTYPE html>
         <div class="brand">
           <div class="brand-icon">🏋️</div>
           <div class="brand-text">
-            <h1>91-Day Gym & Aesthetic Transformation</h1>
-            <p>Dec 1, 2026 – Mar 1, 2027 · Morning Gym Split · 24-Piece Inventory · Daily Nutrition</p>
+            <h1>59-Day Gym & Aesthetic Transformation</h1>
+            <p>Jan 1, 2027 – Feb 28, 2027 · Morning Gym Split · 24-Piece Inventory · Daily Nutrition</p>
           </div>
         </div>
 
@@ -920,13 +920,13 @@ html_template = r'''<!DOCTYPE html>
       <div class="stats-bar">
         <div class="stat-pill">
           <div class="lbl">Current Day</div>
-          <div class="val" id="statCurDay">Day 9</div>
-          <div class="sub" id="statCurDate">Wed, 2026-12-09</div>
+          <div class="val" id="statCurDay">Day 1</div>
+          <div class="sub" id="statCurDate">Fri, 2027-01-01</div>
         </div>
         <div class="stat-pill">
-          <div class="lbl">Mar 1st Countdown</div>
-          <div class="val" id="statCountdown" style="color: #f59e0b;">83 Days</div>
-          <div class="sub">Target: Mar 1, 2027</div>
+          <div class="lbl">Feb 28 Countdown</div>
+          <div class="val" id="statCountdown" style="color: #f59e0b;">—</div>
+          <div class="sub">Target: Feb 28, 2027</div>
         </div>
         <div class="stat-pill">
           <div class="lbl">Overall Completion</div>
@@ -935,7 +935,7 @@ html_template = r'''<!DOCTYPE html>
         </div>
         <div class="stat-pill" onclick="setStatusFilter('completed')" style="cursor:pointer" title="Filter completed days">
           <div class="lbl">Days Fully Done</div>
-          <div class="val" id="statDaysDone">0 / 91</div>
+          <div class="val" id="statDaysDone">0 / 59</div>
           <div class="sub">100% finished days</div>
         </div>
         <div class="stat-pill">
@@ -968,10 +968,10 @@ html_template = r'''<!DOCTYPE html>
       <div class="filter-row">
         <!-- Phase Tabs -->
         <div class="tabs-group" id="phaseTabs">
-          <button class="tab-btn active" onclick="setPhaseFilter(0)">All (91 Days)</button>
-          <button class="tab-btn" onclick="setPhaseFilter(1)">Phase 1: Foundation (D1–28)</button>
-          <button class="tab-btn" onclick="setPhaseFilter(2)">Phase 2: Hypertrophy (D29–63)</button>
-          <button class="tab-btn" onclick="setPhaseFilter(3)">Phase 3: Aesthetic V-Taper (D64–91)</button>
+          <button class="tab-btn active" onclick="setPhaseFilter(0)">All (59 Days)</button>
+          <button class="tab-btn" onclick="setPhaseFilter(1)">Phase 1: Foundation (D1–17)</button>
+          <button class="tab-btn" onclick="setPhaseFilter(2)">Phase 2: Hypertrophy (D18–38)</button>
+          <button class="tab-btn" onclick="setPhaseFilter(3)">Phase 3: Aesthetic V-Taper (D39–59)</button>
         </div>
 
         <!-- Search Box -->
@@ -1005,7 +1005,7 @@ html_template = r'''<!DOCTYPE html>
       </div>
     </div>
 
-    <!-- 91 DAYS LIST CONTAINER -->
+    <!-- 59 DAYS LIST CONTAINER -->
     <div class="days-grid" id="daysGrid"></div>
   </main>
 
@@ -1115,7 +1115,7 @@ html_template = r'''<!DOCTYPE html>
     // ════════════════════════════════════════════════════════════════════
     // STATE MANAGEMENT & REST-DAY SWAP ENGINE
     // ════════════════════════════════════════════════════════════════════
-    const STORAGE_KEY = 'wt_progress_gym_91d';
+    const STORAGE_KEY = 'wt_progress_gym_59d_2027';
     let progressState = {
       checks: {},
       water: {},
@@ -1270,6 +1270,23 @@ html_template = r'''<!DOCTYPE html>
     }
 
     function renderExerciseRow(ex) {
+      if (ex.kind === 'warmup') {
+        return `
+          <div class="task-item ${isDone(ex.id) ? 'done' : ''}">
+            <input type="checkbox" class="task-chk" aria-label="${ex.name}" ${isDone(ex.id) ? 'checked' : ''} onchange="toggleTask('${ex.id}')" />
+            <div class="task-info">
+              <div class="task-name">
+                <span>🔥 ${ex.name}</span>
+                <a href="${ex.yt}" target="_blank" rel="noopener noreferrer" class="yt-btn">▶ ${ex.ytLabel}</a>
+              </div>
+              <div class="task-meta">
+                <span class="eq-chip">${ex.duration}</span>
+                <span>${ex.coach}</span>
+                <span>${ex.eqLabel}</span>
+              </div>
+            </div>
+          </div>`;
+      }
       return `
         <div class="task-item ${isDone(ex.id) ? 'done' : ''}">
           <input type="checkbox" class="task-chk" ${isDone(ex.id) ? 'checked' : ''} onchange="toggleTask('${ex.id}')" />
@@ -1363,8 +1380,8 @@ html_template = r'''<!DOCTYPE html>
             <!-- Morning Gym Session -->
             <div class="sec-box">
               <div class="sec-title">
-                <span>☀️ Morning Gym Session (Single Daily Session)</span>
-                <span class="sec-sub">${isRest ? 'Recovery & Optional Light Cardio' : 'Weights + Core + Finisher'}</span>
+                <span>☀️ Morning Gym Session</span>
+                <span class="sec-sub">${isRest ? 'Recovery & Optional Light Cardio' : 'Warm-up + Weights + Core + Finisher'}</span>
               </div>
               ${eff.morning.map(renderExerciseRow).join('')}
             </div>
@@ -1538,12 +1555,11 @@ html_template = r'''<!DOCTYPE html>
       document.getElementById('statCurDay').textContent = `Day ${todayObj.day}`;
       document.getElementById('statCurDate').textContent = `${todayObj.weekday.slice(0,3)}, ${todayObj.date}`;
 
-      // Countdown to March 1, 2027 (Month index 2 = March)
       const now = new Date();
-      const targetDate = new Date(2027, 2, 1);
-      const diffMs = targetDate - now;
-      const daysLeft = Math.max(0, Math.ceil(diffMs / (1000 * 60 * 60 * 24)));
-      document.getElementById('statCountdown').textContent = `${daysLeft} Days`;
+      const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+      const target = Date.parse(WORKOUT_PLAN[WORKOUT_PLAN.length - 1].date);
+      const daysLeft = Math.max(0, (target - today) / 86400000);
+      document.getElementById('statCountdown').textContent = `${daysLeft} ${daysLeft === 1 ? 'Day' : 'Days'}`;
 
       let totalTasks = 0;
       let totalCompleted = 0;
@@ -1623,7 +1639,7 @@ html_template = r'''<!DOCTYPE html>
       const dataStr = 'data:text/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(progressState, null, 2));
       const a = document.createElement('a');
       a.setAttribute('href', dataStr);
-      a.setAttribute('download', `gym_91d_progress_${new Date().toISOString().slice(0, 10)}.json`);
+      a.setAttribute('download', `gym_59d_2027_progress_${new Date().toISOString().slice(0, 10)}.json`);
       document.body.appendChild(a);
       a.click();
       a.remove();
@@ -1694,11 +1710,11 @@ if eq_dir.exists():
         b64 = base64.b64encode(img_path.read_bytes()).decode('ascii')
         eq_images[img_path.name] = f"data:image/jpeg;base64,{b64}"
 
-inline_block = f"""  <!-- LOAD WORKOUT DATA -->\n  <!-- INLINE 91-DAY GYM TRANSFORMATION DATA (Self-Contained) -->\n  <script>\n    const WORKOUT_PLAN = {workout_plan_json};\n    const EQUIPMENT_INVENTORY = {eq_json};\n    if (typeof window !== 'undefined') {{ window.WORKOUT_PLAN = WORKOUT_PLAN; window.EQUIPMENT_INVENTORY = EQUIPMENT_INVENTORY; }}\n  </script>"""
+inline_block = f"""  <!-- LOAD WORKOUT DATA -->\n  <!-- INLINE 59-DAY GYM TRANSFORMATION DATA (Self-Contained) -->\n  <script>\n    const WORKOUT_PLAN = {workout_plan_json};\n    const EQUIPMENT_INVENTORY = {eq_json};\n    if (typeof window !== 'undefined') {{ window.WORKOUT_PLAN = WORKOUT_PLAN; window.EQUIPMENT_INVENTORY = EQUIPMENT_INVENTORY; }}\n  </script>"""
 final_html = html_template.replace('  <!-- LOAD WORKOUT DATA -->\n  <script src="workout_data.js"></script>', inline_block, 1)
 final_html = final_html.replace('__EQUIPMENT_IMAGES__', json.dumps(eq_images), 1)
 
 with open(BASE_DIR / 'index.html', 'w') as f:
     f.write(final_html)
 
-print("Generated index.html successfully with inlined 91-day gym dataset & equipment inventory!")
+print("Generated index.html successfully with inlined 59-day gym dataset & equipment inventory!")

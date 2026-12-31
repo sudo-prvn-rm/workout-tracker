@@ -4,9 +4,9 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 
-start_date = datetime.date(2026, 12, 1)  # Tuesday
-end_date = datetime.date(2027, 3, 1)     # Monday
-# Total: 91 days (13 weeks)
+start_date = datetime.date(2027, 1, 1)
+end_date = datetime.date(2027, 2, 28)
+first_monday = start_date - datetime.timedelta(days=start_date.weekday())
 
 # 24 Equipment Types Inventory (grouped by category)
 EQUIPMENT_INVENTORY = [
@@ -441,6 +441,25 @@ def build_template(template_type, day_num, sets_count, rest_time):
             ]
         }
 
+def make_warmup(template_type, day_num):
+    if template_type in ("Push", "Pull", "Upper"):
+        focus, coach, video = "Upper body", "MadFit", "mf6CZ5_7dfc"
+    elif template_type in ("Legs", "Lower"):
+        focus, coach, video = "Lower body", "Chloe Ting", "V5zxRj3MPXA"
+    else:
+        focus, coach, video = "Full body", "Caroline Girvan", "c0VxUFHdYzs"
+    return {
+        "id": f"warmup_{day_num}",
+        "kind": "warmup",
+        "name": f"{focus} warm-up",
+        "eqLabel": "No equipment",
+        "duration": "5 min",
+        "coach": coach,
+        "yt": f"https://www.youtube.com/watch?v={video}",
+        "ytLabel": "Follow along on YouTube"
+    }
+
+
 days_data = []
 curr = start_date
 day_num = 1
@@ -449,19 +468,17 @@ while curr <= end_date:
     date_str = curr.strftime("%Y-%m-%d")
     weekday_str = curr.strftime("%A")
     weekday_idx = curr.weekday()  # Mon=0, Tue=1, Wed=2, Thu=3, Fri=4, Sat=5, Sun=6
-    # Calendar week index starting from Dec 1 (Week 1 = Dec 1..Dec 6, Week 2 = Dec 7..Dec 13, ...)
-    # Using ISO-like Monday-anchored week offset from Nov 30, 2026:
-    week_num = ((curr - datetime.date(2026, 11, 30)).days // 7) + 1
+    week_num = (curr - first_monday).days // 7 + 1
     is_hometown_week = (week_num % 3 == 0)
 
-    # 3-Phase Periodization (91 days)
-    if day_num <= 28:
+    # 3-Phase Periodization (59 days)
+    if week_num <= 3:
         phase = 1
         phase_name = "Phase 1 — Neural Adaptation & Compound Form"
         tempo_note = "3 sets · 2 RIR · Master Barbell Squat, Bench, Lat Pulldown & RDL form."
         rest_time = "75–90s"
         sets_count = 3
-    elif day_num <= 63:
+    elif week_num <= 6:
         phase = 2
         phase_name = "Phase 2 — Hypertrophy & Progressive Overload"
         tempo_note = "4 sets · 1–2 RIR · Add load or reps every week on compounds & cables."
@@ -501,6 +518,9 @@ while curr <= end_date:
     template_type = split_map[weekday_idx]
     built = build_template(template_type, day_num, sets_count, rest_time)
 
+    if template_type != "Rest":
+        built["exercises"].insert(0, make_warmup(template_type, day_num))
+
     # Consistent PG / Room Daily Nutrition & Supplements (No PG Chicken Feast)
     nutrition = {
         "highlight": "🥚 4 Eggs (2 AM / 2 PM) · 🍌 2 Bananas · 🌱 Sprouts + 5 Almonds · 🥤 1 Scoop Whey · 💊 Omega-3",
@@ -533,7 +553,7 @@ while curr <= end_date:
 print(f"Generated {len(days_data)} days successfully!")
 
 # Write to workout_data.js
-js_content = f"// 91-Day Gym & PG Nutrition Transformation Dataset (Dec 1, 2026 to Mar 1, 2027)\nconst WORKOUT_PLAN = {json.dumps(days_data, indent=2)};\nconst EQUIPMENT_INVENTORY = {json.dumps(EQUIPMENT_INVENTORY, indent=2)};\n"
+js_content = f"// 59-Day Gym & PG Nutrition Transformation Dataset (Jan 1, 2027 to Feb 28, 2027)\nconst WORKOUT_PLAN = {json.dumps(days_data, indent=2)};\nconst EQUIPMENT_INVENTORY = {json.dumps(EQUIPMENT_INVENTORY, indent=2)};\n"
 with open(BASE_DIR / "workout_data.js", "w") as f:
     f.write(js_content)
 

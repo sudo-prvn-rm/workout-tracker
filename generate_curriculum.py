@@ -7,8 +7,8 @@ with open(BASE_DIR / 'workout_plan.json') as f:
     plan = json.load(f)
 
 lines = []
-lines.append("# 🏋️ 91-Day Gym & Aesthetic Transformation Curriculum")
-lines.append("**Dates**: December 1, 2026 – March 1, 2027 (3 Months / 91 Days)")
+lines.append("# 🏋️ 59-Day Gym & Aesthetic Transformation Curriculum")
+lines.append("**Dates**: January 1, 2027 – February 28, 2027 (2 Months / 59 Days)")
 lines.append("**Schedule**: Morning-Only Gym Session (~60–70 min) · Wednesday Rest (Normal Weeks) · Sunday Rest (Every 3rd Week — Home Town)")
 lines.append("**Diet**: 4 Eggs (2 AM / 2 PM), 2 Bananas, Moong Sprouts + 5 Almonds, 1 Scoop Protein Powder, 1 Omega-3 Fish Oil + PG Meals\n")
 lines.append("---\n")
@@ -27,6 +27,9 @@ for day in plan:
     lines.append("\n#### ☀️ Morning Gym Session")
     for ex in day['morning']:
         yt_link = f"[{ex['ytLabel']}]({ex['yt']})" if ex.get('yt') else ""
+        if ex.get("kind") == "warmup":
+            lines.append(f"- [ ] **{ex['name']}** · {ex['duration']} with {ex['coach']} · {yt_link}")
+            continue
         lines.append(f"- [ ] **{ex['name']}** (`{ex['eqLabel']}`): {ex['sets']} sets × {ex['reps']} | **Load**: {ex['load']} | **Tempo**: {ex['tempo']} | **Rest**: {ex['rest']} {yt_link}")
         if ex.get('fallback'):
             lines.append(f"  - *Fallback*: {ex['fallback']}")

@@ -1,7 +1,7 @@
 {
   "name": "workout-tracker",
   "version": "3.0.0",
-  "description": "91-Day Gym & Aesthetic Transformation Tracker (Dec 1, 2026 - Mar 1, 2027)",
+  "description": "59-Day Gym & Aesthetic Transformation Tracker (Jan 1, 2027 - Feb 28, 2027)",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
