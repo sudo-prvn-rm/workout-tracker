@@ -46,7 +46,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "75\u201390s",
         "yt": "https://www.youtube.com/watch?v=ecRF8ERf2q4",
-        "ytLabel": "Scott Herman \u2014 Close-Grip Lat Pulldown"
+        "ytLabel": "Bodybuilding.com \u2014 Close-Grip Lat Pulldown"
       },
       {
         "id": "m_1_3",
@@ -72,7 +72,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=PPrzBWZDOhA",
-        "ytLabel": "Renaissance Periodization \u2014 Cable Lateral Raise"
+        "ytLabel": "Testosterone Nation \u2014 Cable Lateral Raise"
       },
       {
         "id": "m_1_5",
@@ -98,7 +98,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=NFzTWp2qpiE",
-        "ytLabel": "Scott Herman \u2014 Cable Bicep Curl"
+        "ytLabel": "Fit Father Project \u2014 Cable Bicep Curl"
       },
       {
         "id": "m_1_7",
@@ -168,8 +168,8 @@ const WORKOUT_PLAN = [
         "load": "Heavy Kettlebell",
         "tempo": "3-1-1-0",
         "rest": "75\u201390s",
-        "yt": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
-        "ytLabel": "Scott Herman \u2014 Goblet Squat Guide"
+        "yt": "https://www.youtube.com/watch?v=LVqpiSrnNbA",
+        "ytLabel": "OriGym \u2014 Kettlebell Goblet Squat"
       },
       {
         "id": "m_2_3",
@@ -181,8 +181,8 @@ const WORKOUT_PLAN = [
         "load": "Dumbbells",
         "tempo": "Controlled",
         "rest": "75\u201390s",
-        "yt": "https://www.youtube.com/watch?v=L8fvypPrzzs",
-        "ytLabel": "CrossFit \u2014 Walking Lunge Form"
+        "yt": "https://www.youtube.com/watch?v=I_rMQRrwseI",
+        "ytLabel": "Live Lean TV Daily Exercises \u2014 Dumbbell Walking Lunge"
       },
       {
         "id": "m_2_4",
@@ -208,7 +208,7 @@ const WORKOUT_PLAN = [
         "tempo": "Explosive Hip Hinge",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=YSxHifyI6s8",
-        "ytLabel": "FitnessBlender \u2014 Kettlebell Swing Form"
+        "ytLabel": "Men\u2019s Health \u2014 Kettlebell Swing Form"
       },
       {
         "id": "m_2_6",
@@ -291,8 +291,8 @@ const WORKOUT_PLAN = [
         "load": "Medicine Ball",
         "tempo": "Controlled",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=wkD8rjkodUI",
-        "ytLabel": "Scott Herman \u2014 Russian Twist"
+        "yt": "https://www.youtube.com/watch?v=rqjslVSWLYI",
+        "ytLabel": "OriGym \u2014 Medicine Ball Russian Twist"
       },
       {
         "id": "m_3_3",
@@ -318,7 +318,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_3_5",
@@ -330,8 +330,8 @@ const WORKOUT_PLAN = [
         "load": "Weight Plates",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_3_6",
@@ -441,7 +441,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=taI4XduLpTk",
-        "ytLabel": "Scott Herman \u2014 Standing Cable Crossover"
+        "ytLabel": "LIVESTRONG \u2014 Standing Cable Crossover"
       },
       {
         "id": "m_4_6",
@@ -551,7 +551,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_5_5",
@@ -564,7 +564,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=fIWP-FRFNU0",
-        "ytLabel": "Scott Herman \u2014 EZ-Bar Preacher Curl"
+        "ytLabel": "KAGED \u2014 EZ-Bar Preacher Curl"
       },
       {
         "id": "m_5_6",
@@ -696,7 +696,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "120s",
         "yt": "https://www.youtube.com/watch?v=ultWZbUMPL8",
-        "ytLabel": "Alan Thrall \u2014 How To Squat"
+        "ytLabel": "CrossFit \u2014 How To Squat"
       },
       {
         "id": "m_7_2",
@@ -748,8 +748,8 @@ const WORKOUT_PLAN = [
         "load": "Plates / DBs",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_7_6",
@@ -820,7 +820,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "75\u201390s",
         "yt": "https://www.youtube.com/watch?v=ecRF8ERf2q4",
-        "ytLabel": "Scott Herman \u2014 Close-Grip Lat Pulldown"
+        "ytLabel": "Bodybuilding.com \u2014 Close-Grip Lat Pulldown"
       },
       {
         "id": "m_8_3",
@@ -846,7 +846,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=PPrzBWZDOhA",
-        "ytLabel": "Renaissance Periodization \u2014 Cable Lateral Raise"
+        "ytLabel": "Testosterone Nation \u2014 Cable Lateral Raise"
       },
       {
         "id": "m_8_5",
@@ -872,7 +872,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=NFzTWp2qpiE",
-        "ytLabel": "Scott Herman \u2014 Cable Bicep Curl"
+        "ytLabel": "Fit Father Project \u2014 Cable Bicep Curl"
       },
       {
         "id": "m_8_7",
@@ -942,8 +942,8 @@ const WORKOUT_PLAN = [
         "load": "Heavy Kettlebell",
         "tempo": "3-1-1-0",
         "rest": "75\u201390s",
-        "yt": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
-        "ytLabel": "Scott Herman \u2014 Goblet Squat Guide"
+        "yt": "https://www.youtube.com/watch?v=LVqpiSrnNbA",
+        "ytLabel": "OriGym \u2014 Kettlebell Goblet Squat"
       },
       {
         "id": "m_9_3",
@@ -955,8 +955,8 @@ const WORKOUT_PLAN = [
         "load": "Dumbbells",
         "tempo": "Controlled",
         "rest": "75\u201390s",
-        "yt": "https://www.youtube.com/watch?v=L8fvypPrzzs",
-        "ytLabel": "CrossFit \u2014 Walking Lunge Form"
+        "yt": "https://www.youtube.com/watch?v=I_rMQRrwseI",
+        "ytLabel": "Live Lean TV Daily Exercises \u2014 Dumbbell Walking Lunge"
       },
       {
         "id": "m_9_4",
@@ -982,7 +982,7 @@ const WORKOUT_PLAN = [
         "tempo": "Explosive Hip Hinge",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=YSxHifyI6s8",
-        "ytLabel": "FitnessBlender \u2014 Kettlebell Swing Form"
+        "ytLabel": "Men\u2019s Health \u2014 Kettlebell Swing Form"
       },
       {
         "id": "m_9_6",
@@ -1065,8 +1065,8 @@ const WORKOUT_PLAN = [
         "load": "Medicine Ball",
         "tempo": "Controlled",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=wkD8rjkodUI",
-        "ytLabel": "Scott Herman \u2014 Russian Twist"
+        "yt": "https://www.youtube.com/watch?v=rqjslVSWLYI",
+        "ytLabel": "OriGym \u2014 Medicine Ball Russian Twist"
       },
       {
         "id": "m_10_3",
@@ -1092,7 +1092,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_10_5",
@@ -1104,8 +1104,8 @@ const WORKOUT_PLAN = [
         "load": "Weight Plates",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_10_6",
@@ -1215,7 +1215,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=taI4XduLpTk",
-        "ytLabel": "Scott Herman \u2014 Standing Cable Crossover"
+        "ytLabel": "LIVESTRONG \u2014 Standing Cable Crossover"
       },
       {
         "id": "m_11_6",
@@ -1325,7 +1325,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_12_5",
@@ -1338,7 +1338,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=fIWP-FRFNU0",
-        "ytLabel": "Scott Herman \u2014 EZ-Bar Preacher Curl"
+        "ytLabel": "KAGED \u2014 EZ-Bar Preacher Curl"
       },
       {
         "id": "m_12_6",
@@ -1409,7 +1409,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "120s",
         "yt": "https://www.youtube.com/watch?v=ultWZbUMPL8",
-        "ytLabel": "Alan Thrall \u2014 How To Squat"
+        "ytLabel": "CrossFit \u2014 How To Squat"
       },
       {
         "id": "m_13_2",
@@ -1461,8 +1461,8 @@ const WORKOUT_PLAN = [
         "load": "Plates / DBs",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_13_6",
@@ -1533,7 +1533,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "75\u201390s",
         "yt": "https://www.youtube.com/watch?v=ecRF8ERf2q4",
-        "ytLabel": "Scott Herman \u2014 Close-Grip Lat Pulldown"
+        "ytLabel": "Bodybuilding.com \u2014 Close-Grip Lat Pulldown"
       },
       {
         "id": "m_14_3",
@@ -1559,7 +1559,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=PPrzBWZDOhA",
-        "ytLabel": "Renaissance Periodization \u2014 Cable Lateral Raise"
+        "ytLabel": "Testosterone Nation \u2014 Cable Lateral Raise"
       },
       {
         "id": "m_14_5",
@@ -1585,7 +1585,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=NFzTWp2qpiE",
-        "ytLabel": "Scott Herman \u2014 Cable Bicep Curl"
+        "ytLabel": "Fit Father Project \u2014 Cable Bicep Curl"
       },
       {
         "id": "m_14_7",
@@ -1655,8 +1655,8 @@ const WORKOUT_PLAN = [
         "load": "Heavy Kettlebell",
         "tempo": "3-1-1-0",
         "rest": "75\u201390s",
-        "yt": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
-        "ytLabel": "Scott Herman \u2014 Goblet Squat Guide"
+        "yt": "https://www.youtube.com/watch?v=LVqpiSrnNbA",
+        "ytLabel": "OriGym \u2014 Kettlebell Goblet Squat"
       },
       {
         "id": "m_15_3",
@@ -1668,8 +1668,8 @@ const WORKOUT_PLAN = [
         "load": "Dumbbells",
         "tempo": "Controlled",
         "rest": "75\u201390s",
-        "yt": "https://www.youtube.com/watch?v=L8fvypPrzzs",
-        "ytLabel": "CrossFit \u2014 Walking Lunge Form"
+        "yt": "https://www.youtube.com/watch?v=I_rMQRrwseI",
+        "ytLabel": "Live Lean TV Daily Exercises \u2014 Dumbbell Walking Lunge"
       },
       {
         "id": "m_15_4",
@@ -1695,7 +1695,7 @@ const WORKOUT_PLAN = [
         "tempo": "Explosive Hip Hinge",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=YSxHifyI6s8",
-        "ytLabel": "FitnessBlender \u2014 Kettlebell Swing Form"
+        "ytLabel": "Men\u2019s Health \u2014 Kettlebell Swing Form"
       },
       {
         "id": "m_15_6",
@@ -1778,8 +1778,8 @@ const WORKOUT_PLAN = [
         "load": "Medicine Ball",
         "tempo": "Controlled",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=wkD8rjkodUI",
-        "ytLabel": "Scott Herman \u2014 Russian Twist"
+        "yt": "https://www.youtube.com/watch?v=rqjslVSWLYI",
+        "ytLabel": "OriGym \u2014 Medicine Ball Russian Twist"
       },
       {
         "id": "m_16_3",
@@ -1805,7 +1805,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_16_5",
@@ -1817,8 +1817,8 @@ const WORKOUT_PLAN = [
         "load": "Weight Plates",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_16_6",
@@ -1989,7 +1989,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=taI4XduLpTk",
-        "ytLabel": "Scott Herman \u2014 Standing Cable Crossover"
+        "ytLabel": "LIVESTRONG \u2014 Standing Cable Crossover"
       },
       {
         "id": "m_18_6",
@@ -2099,7 +2099,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_19_5",
@@ -2112,7 +2112,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=fIWP-FRFNU0",
-        "ytLabel": "Scott Herman \u2014 EZ-Bar Preacher Curl"
+        "ytLabel": "KAGED \u2014 EZ-Bar Preacher Curl"
       },
       {
         "id": "m_19_6",
@@ -2244,7 +2244,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "120s",
         "yt": "https://www.youtube.com/watch?v=ultWZbUMPL8",
-        "ytLabel": "Alan Thrall \u2014 How To Squat"
+        "ytLabel": "CrossFit \u2014 How To Squat"
       },
       {
         "id": "m_21_2",
@@ -2296,8 +2296,8 @@ const WORKOUT_PLAN = [
         "load": "Plates / DBs",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_21_6",
@@ -2368,7 +2368,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60\u201375s",
         "yt": "https://www.youtube.com/watch?v=ecRF8ERf2q4",
-        "ytLabel": "Scott Herman \u2014 Close-Grip Lat Pulldown"
+        "ytLabel": "Bodybuilding.com \u2014 Close-Grip Lat Pulldown"
       },
       {
         "id": "m_22_3",
@@ -2394,7 +2394,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=PPrzBWZDOhA",
-        "ytLabel": "Renaissance Periodization \u2014 Cable Lateral Raise"
+        "ytLabel": "Testosterone Nation \u2014 Cable Lateral Raise"
       },
       {
         "id": "m_22_5",
@@ -2420,7 +2420,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=NFzTWp2qpiE",
-        "ytLabel": "Scott Herman \u2014 Cable Bicep Curl"
+        "ytLabel": "Fit Father Project \u2014 Cable Bicep Curl"
       },
       {
         "id": "m_22_7",
@@ -2490,8 +2490,8 @@ const WORKOUT_PLAN = [
         "load": "Heavy Kettlebell",
         "tempo": "3-1-1-0",
         "rest": "60\u201375s",
-        "yt": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
-        "ytLabel": "Scott Herman \u2014 Goblet Squat Guide"
+        "yt": "https://www.youtube.com/watch?v=LVqpiSrnNbA",
+        "ytLabel": "OriGym \u2014 Kettlebell Goblet Squat"
       },
       {
         "id": "m_23_3",
@@ -2503,8 +2503,8 @@ const WORKOUT_PLAN = [
         "load": "Dumbbells",
         "tempo": "Controlled",
         "rest": "60\u201375s",
-        "yt": "https://www.youtube.com/watch?v=L8fvypPrzzs",
-        "ytLabel": "CrossFit \u2014 Walking Lunge Form"
+        "yt": "https://www.youtube.com/watch?v=I_rMQRrwseI",
+        "ytLabel": "Live Lean TV Daily Exercises \u2014 Dumbbell Walking Lunge"
       },
       {
         "id": "m_23_4",
@@ -2530,7 +2530,7 @@ const WORKOUT_PLAN = [
         "tempo": "Explosive Hip Hinge",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=YSxHifyI6s8",
-        "ytLabel": "FitnessBlender \u2014 Kettlebell Swing Form"
+        "ytLabel": "Men\u2019s Health \u2014 Kettlebell Swing Form"
       },
       {
         "id": "m_23_6",
@@ -2613,8 +2613,8 @@ const WORKOUT_PLAN = [
         "load": "Medicine Ball",
         "tempo": "Controlled",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=wkD8rjkodUI",
-        "ytLabel": "Scott Herman \u2014 Russian Twist"
+        "yt": "https://www.youtube.com/watch?v=rqjslVSWLYI",
+        "ytLabel": "OriGym \u2014 Medicine Ball Russian Twist"
       },
       {
         "id": "m_24_3",
@@ -2640,7 +2640,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_24_5",
@@ -2652,8 +2652,8 @@ const WORKOUT_PLAN = [
         "load": "Weight Plates",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_24_6",
@@ -2763,7 +2763,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=taI4XduLpTk",
-        "ytLabel": "Scott Herman \u2014 Standing Cable Crossover"
+        "ytLabel": "LIVESTRONG \u2014 Standing Cable Crossover"
       },
       {
         "id": "m_25_6",
@@ -2873,7 +2873,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_26_5",
@@ -2886,7 +2886,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=fIWP-FRFNU0",
-        "ytLabel": "Scott Herman \u2014 EZ-Bar Preacher Curl"
+        "ytLabel": "KAGED \u2014 EZ-Bar Preacher Curl"
       },
       {
         "id": "m_26_6",
@@ -3018,7 +3018,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "120s",
         "yt": "https://www.youtube.com/watch?v=ultWZbUMPL8",
-        "ytLabel": "Alan Thrall \u2014 How To Squat"
+        "ytLabel": "CrossFit \u2014 How To Squat"
       },
       {
         "id": "m_28_2",
@@ -3070,8 +3070,8 @@ const WORKOUT_PLAN = [
         "load": "Plates / DBs",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_28_6",
@@ -3142,7 +3142,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60\u201375s",
         "yt": "https://www.youtube.com/watch?v=ecRF8ERf2q4",
-        "ytLabel": "Scott Herman \u2014 Close-Grip Lat Pulldown"
+        "ytLabel": "Bodybuilding.com \u2014 Close-Grip Lat Pulldown"
       },
       {
         "id": "m_29_3",
@@ -3168,7 +3168,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=PPrzBWZDOhA",
-        "ytLabel": "Renaissance Periodization \u2014 Cable Lateral Raise"
+        "ytLabel": "Testosterone Nation \u2014 Cable Lateral Raise"
       },
       {
         "id": "m_29_5",
@@ -3194,7 +3194,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=NFzTWp2qpiE",
-        "ytLabel": "Scott Herman \u2014 Cable Bicep Curl"
+        "ytLabel": "Fit Father Project \u2014 Cable Bicep Curl"
       },
       {
         "id": "m_29_7",
@@ -3264,8 +3264,8 @@ const WORKOUT_PLAN = [
         "load": "Heavy Kettlebell",
         "tempo": "3-1-1-0",
         "rest": "60\u201375s",
-        "yt": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
-        "ytLabel": "Scott Herman \u2014 Goblet Squat Guide"
+        "yt": "https://www.youtube.com/watch?v=LVqpiSrnNbA",
+        "ytLabel": "OriGym \u2014 Kettlebell Goblet Squat"
       },
       {
         "id": "m_30_3",
@@ -3277,8 +3277,8 @@ const WORKOUT_PLAN = [
         "load": "Dumbbells",
         "tempo": "Controlled",
         "rest": "60\u201375s",
-        "yt": "https://www.youtube.com/watch?v=L8fvypPrzzs",
-        "ytLabel": "CrossFit \u2014 Walking Lunge Form"
+        "yt": "https://www.youtube.com/watch?v=I_rMQRrwseI",
+        "ytLabel": "Live Lean TV Daily Exercises \u2014 Dumbbell Walking Lunge"
       },
       {
         "id": "m_30_4",
@@ -3304,7 +3304,7 @@ const WORKOUT_PLAN = [
         "tempo": "Explosive Hip Hinge",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=YSxHifyI6s8",
-        "ytLabel": "FitnessBlender \u2014 Kettlebell Swing Form"
+        "ytLabel": "Men\u2019s Health \u2014 Kettlebell Swing Form"
       },
       {
         "id": "m_30_6",
@@ -3387,8 +3387,8 @@ const WORKOUT_PLAN = [
         "load": "Medicine Ball",
         "tempo": "Controlled",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=wkD8rjkodUI",
-        "ytLabel": "Scott Herman \u2014 Russian Twist"
+        "yt": "https://www.youtube.com/watch?v=rqjslVSWLYI",
+        "ytLabel": "OriGym \u2014 Medicine Ball Russian Twist"
       },
       {
         "id": "m_31_3",
@@ -3414,7 +3414,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_31_5",
@@ -3426,8 +3426,8 @@ const WORKOUT_PLAN = [
         "load": "Weight Plates",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_31_6",
@@ -3537,7 +3537,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=taI4XduLpTk",
-        "ytLabel": "Scott Herman \u2014 Standing Cable Crossover"
+        "ytLabel": "LIVESTRONG \u2014 Standing Cable Crossover"
       },
       {
         "id": "m_32_6",
@@ -3647,7 +3647,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_33_5",
@@ -3660,7 +3660,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=fIWP-FRFNU0",
-        "ytLabel": "Scott Herman \u2014 EZ-Bar Preacher Curl"
+        "ytLabel": "KAGED \u2014 EZ-Bar Preacher Curl"
       },
       {
         "id": "m_33_6",
@@ -3731,7 +3731,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "120s",
         "yt": "https://www.youtube.com/watch?v=ultWZbUMPL8",
-        "ytLabel": "Alan Thrall \u2014 How To Squat"
+        "ytLabel": "CrossFit \u2014 How To Squat"
       },
       {
         "id": "m_34_2",
@@ -3783,8 +3783,8 @@ const WORKOUT_PLAN = [
         "load": "Plates / DBs",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_34_6",
@@ -3855,7 +3855,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60\u201375s",
         "yt": "https://www.youtube.com/watch?v=ecRF8ERf2q4",
-        "ytLabel": "Scott Herman \u2014 Close-Grip Lat Pulldown"
+        "ytLabel": "Bodybuilding.com \u2014 Close-Grip Lat Pulldown"
       },
       {
         "id": "m_35_3",
@@ -3881,7 +3881,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=PPrzBWZDOhA",
-        "ytLabel": "Renaissance Periodization \u2014 Cable Lateral Raise"
+        "ytLabel": "Testosterone Nation \u2014 Cable Lateral Raise"
       },
       {
         "id": "m_35_5",
@@ -3907,7 +3907,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=NFzTWp2qpiE",
-        "ytLabel": "Scott Herman \u2014 Cable Bicep Curl"
+        "ytLabel": "Fit Father Project \u2014 Cable Bicep Curl"
       },
       {
         "id": "m_35_7",
@@ -3977,8 +3977,8 @@ const WORKOUT_PLAN = [
         "load": "Heavy Kettlebell",
         "tempo": "3-1-1-0",
         "rest": "60\u201375s",
-        "yt": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
-        "ytLabel": "Scott Herman \u2014 Goblet Squat Guide"
+        "yt": "https://www.youtube.com/watch?v=LVqpiSrnNbA",
+        "ytLabel": "OriGym \u2014 Kettlebell Goblet Squat"
       },
       {
         "id": "m_36_3",
@@ -3990,8 +3990,8 @@ const WORKOUT_PLAN = [
         "load": "Dumbbells",
         "tempo": "Controlled",
         "rest": "60\u201375s",
-        "yt": "https://www.youtube.com/watch?v=L8fvypPrzzs",
-        "ytLabel": "CrossFit \u2014 Walking Lunge Form"
+        "yt": "https://www.youtube.com/watch?v=I_rMQRrwseI",
+        "ytLabel": "Live Lean TV Daily Exercises \u2014 Dumbbell Walking Lunge"
       },
       {
         "id": "m_36_4",
@@ -4017,7 +4017,7 @@ const WORKOUT_PLAN = [
         "tempo": "Explosive Hip Hinge",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=YSxHifyI6s8",
-        "ytLabel": "FitnessBlender \u2014 Kettlebell Swing Form"
+        "ytLabel": "Men\u2019s Health \u2014 Kettlebell Swing Form"
       },
       {
         "id": "m_36_6",
@@ -4100,8 +4100,8 @@ const WORKOUT_PLAN = [
         "load": "Medicine Ball",
         "tempo": "Controlled",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=wkD8rjkodUI",
-        "ytLabel": "Scott Herman \u2014 Russian Twist"
+        "yt": "https://www.youtube.com/watch?v=rqjslVSWLYI",
+        "ytLabel": "OriGym \u2014 Medicine Ball Russian Twist"
       },
       {
         "id": "m_37_3",
@@ -4127,7 +4127,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_37_5",
@@ -4139,8 +4139,8 @@ const WORKOUT_PLAN = [
         "load": "Weight Plates",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_37_6",
@@ -4311,7 +4311,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=taI4XduLpTk",
-        "ytLabel": "Scott Herman \u2014 Standing Cable Crossover"
+        "ytLabel": "LIVESTRONG \u2014 Standing Cable Crossover"
       },
       {
         "id": "m_39_6",
@@ -4421,7 +4421,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_40_5",
@@ -4434,7 +4434,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=fIWP-FRFNU0",
-        "ytLabel": "Scott Herman \u2014 EZ-Bar Preacher Curl"
+        "ytLabel": "KAGED \u2014 EZ-Bar Preacher Curl"
       },
       {
         "id": "m_40_6",
@@ -4566,7 +4566,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "120s",
         "yt": "https://www.youtube.com/watch?v=ultWZbUMPL8",
-        "ytLabel": "Alan Thrall \u2014 How To Squat"
+        "ytLabel": "CrossFit \u2014 How To Squat"
       },
       {
         "id": "m_42_2",
@@ -4618,8 +4618,8 @@ const WORKOUT_PLAN = [
         "load": "Plates / DBs",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_42_6",
@@ -4690,7 +4690,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45\u201360s",
         "yt": "https://www.youtube.com/watch?v=ecRF8ERf2q4",
-        "ytLabel": "Scott Herman \u2014 Close-Grip Lat Pulldown"
+        "ytLabel": "Bodybuilding.com \u2014 Close-Grip Lat Pulldown"
       },
       {
         "id": "m_43_3",
@@ -4716,7 +4716,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=PPrzBWZDOhA",
-        "ytLabel": "Renaissance Periodization \u2014 Cable Lateral Raise"
+        "ytLabel": "Testosterone Nation \u2014 Cable Lateral Raise"
       },
       {
         "id": "m_43_5",
@@ -4742,7 +4742,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=NFzTWp2qpiE",
-        "ytLabel": "Scott Herman \u2014 Cable Bicep Curl"
+        "ytLabel": "Fit Father Project \u2014 Cable Bicep Curl"
       },
       {
         "id": "m_43_7",
@@ -4812,8 +4812,8 @@ const WORKOUT_PLAN = [
         "load": "Heavy Kettlebell",
         "tempo": "3-1-1-0",
         "rest": "45\u201360s",
-        "yt": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
-        "ytLabel": "Scott Herman \u2014 Goblet Squat Guide"
+        "yt": "https://www.youtube.com/watch?v=LVqpiSrnNbA",
+        "ytLabel": "OriGym \u2014 Kettlebell Goblet Squat"
       },
       {
         "id": "m_44_3",
@@ -4825,8 +4825,8 @@ const WORKOUT_PLAN = [
         "load": "Dumbbells",
         "tempo": "Controlled",
         "rest": "45\u201360s",
-        "yt": "https://www.youtube.com/watch?v=L8fvypPrzzs",
-        "ytLabel": "CrossFit \u2014 Walking Lunge Form"
+        "yt": "https://www.youtube.com/watch?v=I_rMQRrwseI",
+        "ytLabel": "Live Lean TV Daily Exercises \u2014 Dumbbell Walking Lunge"
       },
       {
         "id": "m_44_4",
@@ -4852,7 +4852,7 @@ const WORKOUT_PLAN = [
         "tempo": "Explosive Hip Hinge",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=YSxHifyI6s8",
-        "ytLabel": "FitnessBlender \u2014 Kettlebell Swing Form"
+        "ytLabel": "Men\u2019s Health \u2014 Kettlebell Swing Form"
       },
       {
         "id": "m_44_6",
@@ -4935,8 +4935,8 @@ const WORKOUT_PLAN = [
         "load": "Medicine Ball",
         "tempo": "Controlled",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=wkD8rjkodUI",
-        "ytLabel": "Scott Herman \u2014 Russian Twist"
+        "yt": "https://www.youtube.com/watch?v=rqjslVSWLYI",
+        "ytLabel": "OriGym \u2014 Medicine Ball Russian Twist"
       },
       {
         "id": "m_45_3",
@@ -4962,7 +4962,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_45_5",
@@ -4974,8 +4974,8 @@ const WORKOUT_PLAN = [
         "load": "Weight Plates",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_45_6",
@@ -5085,7 +5085,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=taI4XduLpTk",
-        "ytLabel": "Scott Herman \u2014 Standing Cable Crossover"
+        "ytLabel": "LIVESTRONG \u2014 Standing Cable Crossover"
       },
       {
         "id": "m_46_6",
@@ -5195,7 +5195,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_47_5",
@@ -5208,7 +5208,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=fIWP-FRFNU0",
-        "ytLabel": "Scott Herman \u2014 EZ-Bar Preacher Curl"
+        "ytLabel": "KAGED \u2014 EZ-Bar Preacher Curl"
       },
       {
         "id": "m_47_6",
@@ -5340,7 +5340,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "120s",
         "yt": "https://www.youtube.com/watch?v=ultWZbUMPL8",
-        "ytLabel": "Alan Thrall \u2014 How To Squat"
+        "ytLabel": "CrossFit \u2014 How To Squat"
       },
       {
         "id": "m_49_2",
@@ -5392,8 +5392,8 @@ const WORKOUT_PLAN = [
         "load": "Plates / DBs",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_49_6",
@@ -5464,7 +5464,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45\u201360s",
         "yt": "https://www.youtube.com/watch?v=ecRF8ERf2q4",
-        "ytLabel": "Scott Herman \u2014 Close-Grip Lat Pulldown"
+        "ytLabel": "Bodybuilding.com \u2014 Close-Grip Lat Pulldown"
       },
       {
         "id": "m_50_3",
@@ -5490,7 +5490,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=PPrzBWZDOhA",
-        "ytLabel": "Renaissance Periodization \u2014 Cable Lateral Raise"
+        "ytLabel": "Testosterone Nation \u2014 Cable Lateral Raise"
       },
       {
         "id": "m_50_5",
@@ -5516,7 +5516,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=NFzTWp2qpiE",
-        "ytLabel": "Scott Herman \u2014 Cable Bicep Curl"
+        "ytLabel": "Fit Father Project \u2014 Cable Bicep Curl"
       },
       {
         "id": "m_50_7",
@@ -5586,8 +5586,8 @@ const WORKOUT_PLAN = [
         "load": "Heavy Kettlebell",
         "tempo": "3-1-1-0",
         "rest": "45\u201360s",
-        "yt": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
-        "ytLabel": "Scott Herman \u2014 Goblet Squat Guide"
+        "yt": "https://www.youtube.com/watch?v=LVqpiSrnNbA",
+        "ytLabel": "OriGym \u2014 Kettlebell Goblet Squat"
       },
       {
         "id": "m_51_3",
@@ -5599,8 +5599,8 @@ const WORKOUT_PLAN = [
         "load": "Dumbbells",
         "tempo": "Controlled",
         "rest": "45\u201360s",
-        "yt": "https://www.youtube.com/watch?v=L8fvypPrzzs",
-        "ytLabel": "CrossFit \u2014 Walking Lunge Form"
+        "yt": "https://www.youtube.com/watch?v=I_rMQRrwseI",
+        "ytLabel": "Live Lean TV Daily Exercises \u2014 Dumbbell Walking Lunge"
       },
       {
         "id": "m_51_4",
@@ -5626,7 +5626,7 @@ const WORKOUT_PLAN = [
         "tempo": "Explosive Hip Hinge",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=YSxHifyI6s8",
-        "ytLabel": "FitnessBlender \u2014 Kettlebell Swing Form"
+        "ytLabel": "Men\u2019s Health \u2014 Kettlebell Swing Form"
       },
       {
         "id": "m_51_6",
@@ -5709,8 +5709,8 @@ const WORKOUT_PLAN = [
         "load": "Medicine Ball",
         "tempo": "Controlled",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=wkD8rjkodUI",
-        "ytLabel": "Scott Herman \u2014 Russian Twist"
+        "yt": "https://www.youtube.com/watch?v=rqjslVSWLYI",
+        "ytLabel": "OriGym \u2014 Medicine Ball Russian Twist"
       },
       {
         "id": "m_52_3",
@@ -5736,7 +5736,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_52_5",
@@ -5748,8 +5748,8 @@ const WORKOUT_PLAN = [
         "load": "Weight Plates",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_52_6",
@@ -5859,7 +5859,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=taI4XduLpTk",
-        "ytLabel": "Scott Herman \u2014 Standing Cable Crossover"
+        "ytLabel": "LIVESTRONG \u2014 Standing Cable Crossover"
       },
       {
         "id": "m_53_6",
@@ -5969,7 +5969,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_54_5",
@@ -5982,7 +5982,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=fIWP-FRFNU0",
-        "ytLabel": "Scott Herman \u2014 EZ-Bar Preacher Curl"
+        "ytLabel": "KAGED \u2014 EZ-Bar Preacher Curl"
       },
       {
         "id": "m_54_6",
@@ -6053,7 +6053,7 @@ const WORKOUT_PLAN = [
         "tempo": "3-1-1-0",
         "rest": "120s",
         "yt": "https://www.youtube.com/watch?v=ultWZbUMPL8",
-        "ytLabel": "Alan Thrall \u2014 How To Squat"
+        "ytLabel": "CrossFit \u2014 How To Squat"
       },
       {
         "id": "m_55_2",
@@ -6105,8 +6105,8 @@ const WORKOUT_PLAN = [
         "load": "Plates / DBs",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_55_6",
@@ -6177,7 +6177,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45\u201360s",
         "yt": "https://www.youtube.com/watch?v=ecRF8ERf2q4",
-        "ytLabel": "Scott Herman \u2014 Close-Grip Lat Pulldown"
+        "ytLabel": "Bodybuilding.com \u2014 Close-Grip Lat Pulldown"
       },
       {
         "id": "m_56_3",
@@ -6203,7 +6203,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=PPrzBWZDOhA",
-        "ytLabel": "Renaissance Periodization \u2014 Cable Lateral Raise"
+        "ytLabel": "Testosterone Nation \u2014 Cable Lateral Raise"
       },
       {
         "id": "m_56_5",
@@ -6229,7 +6229,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-1-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=NFzTWp2qpiE",
-        "ytLabel": "Scott Herman \u2014 Cable Bicep Curl"
+        "ytLabel": "Fit Father Project \u2014 Cable Bicep Curl"
       },
       {
         "id": "m_56_7",
@@ -6299,8 +6299,8 @@ const WORKOUT_PLAN = [
         "load": "Heavy Kettlebell",
         "tempo": "3-1-1-0",
         "rest": "45\u201360s",
-        "yt": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
-        "ytLabel": "Scott Herman \u2014 Goblet Squat Guide"
+        "yt": "https://www.youtube.com/watch?v=LVqpiSrnNbA",
+        "ytLabel": "OriGym \u2014 Kettlebell Goblet Squat"
       },
       {
         "id": "m_57_3",
@@ -6312,8 +6312,8 @@ const WORKOUT_PLAN = [
         "load": "Dumbbells",
         "tempo": "Controlled",
         "rest": "45\u201360s",
-        "yt": "https://www.youtube.com/watch?v=L8fvypPrzzs",
-        "ytLabel": "CrossFit \u2014 Walking Lunge Form"
+        "yt": "https://www.youtube.com/watch?v=I_rMQRrwseI",
+        "ytLabel": "Live Lean TV Daily Exercises \u2014 Dumbbell Walking Lunge"
       },
       {
         "id": "m_57_4",
@@ -6339,7 +6339,7 @@ const WORKOUT_PLAN = [
         "tempo": "Explosive Hip Hinge",
         "rest": "60s",
         "yt": "https://www.youtube.com/watch?v=YSxHifyI6s8",
-        "ytLabel": "FitnessBlender \u2014 Kettlebell Swing Form"
+        "ytLabel": "Men\u2019s Health \u2014 Kettlebell Swing Form"
       },
       {
         "id": "m_57_6",
@@ -6422,8 +6422,8 @@ const WORKOUT_PLAN = [
         "load": "Medicine Ball",
         "tempo": "Controlled",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=wkD8rjkodUI",
-        "ytLabel": "Scott Herman \u2014 Russian Twist"
+        "yt": "https://www.youtube.com/watch?v=rqjslVSWLYI",
+        "ytLabel": "OriGym \u2014 Medicine Ball Russian Twist"
       },
       {
         "id": "m_58_3",
@@ -6449,7 +6449,7 @@ const WORKOUT_PLAN = [
         "tempo": "2-2-1-0",
         "rest": "45s",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X \u2014 Face Pull Form"
+        "ytLabel": "Scott Herman \u2014 Face Pull Form"
       },
       {
         "id": "m_58_5",
@@ -6461,8 +6461,8 @@ const WORKOUT_PLAN = [
         "load": "Weight Plates",
         "tempo": "2-2-1-0",
         "rest": "45s",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman \u2014 Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com \u2014 Standing Dumbbell Calf Raises"
       },
       {
         "id": "m_58_6",

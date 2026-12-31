@@ -73,7 +73,7 @@ EXERCISES = {
         "eq": "dual_pulley",
         "eqLabel": "Dual Pulley + D-Handles",
         "yt": "https://www.youtube.com/watch?v=taI4XduLpTk",
-        "ytLabel": "Scott Herman — Standing Cable Crossover"
+        "ytLabel": "LIVESTRONG — Standing Cable Crossover"
     },
     "flat_db_press": {
         "name": "Flat Dumbbell Bench Press",
@@ -103,14 +103,14 @@ EXERCISES = {
         "eq": "dual_pulley",
         "eqLabel": "Dual Pulley + D-Handle",
         "yt": "https://www.youtube.com/watch?v=PPrzBWZDOhA",
-        "ytLabel": "Renaissance Periodization — Cable Lateral Raise"
+        "ytLabel": "Testosterone Nation — Cable Lateral Raise"
     },
     "face_pulls": {
         "name": "Cable Rope Face Pulls",
         "eq": "dual_pulley",
         "eqLabel": "Dual Pulley + Rope",
         "yt": "https://www.youtube.com/watch?v=rep-qVOkqgk",
-        "ytLabel": "Athlean-X — Face Pull Form"
+        "ytLabel": "Scott Herman — Face Pull Form"
     },
 
     # TRICEPS
@@ -132,8 +132,8 @@ EXERCISES = {
         "name": "Overhead Cable Rope Extension",
         "eq": "rope",
         "eqLabel": "Dual Pulley + Rope",
-        "yt": "https://www.youtube.com/watch?v=YbX7Wd8jQ-Q",
-        "ytLabel": "Scott Herman — Overhead Cable Extension"
+        "yt": "https://www.youtube.com/watch?v=U_qMtEvHuQM",
+        "ytLabel": "StrengthLog — Cable Rope Overhead Triceps Extension"
     },
 
     # BACK & PULL
@@ -149,7 +149,7 @@ EXERCISES = {
         "eq": "lat_pulldown",
         "eqLabel": "Lat Pulldown + D-Handle",
         "yt": "https://www.youtube.com/watch?v=ecRF8ERf2q4",
-        "ytLabel": "Scott Herman — Close-Grip Lat Pulldown"
+        "ytLabel": "Bodybuilding.com — Close-Grip Lat Pulldown"
     },
     "pullups": {
         "name": "Bodyweight Pull-Ups / Assisted",
@@ -170,7 +170,7 @@ EXERCISES = {
         "eq": "barbell",
         "eqLabel": "Barbell + Weight Plates",
         "yt": "https://www.youtube.com/watch?v=FWJR5Ve8bnQ",
-        "ytLabel": "Jeff Nippard — Barbell Row Form"
+        "ytLabel": "Max Euceda — Barbell Row Form"
     },
     "single_arm_db_row": {
         "name": "Single-Arm Dumbbell Row",
@@ -186,7 +186,7 @@ EXERCISES = {
         "eq": "preacher_curl_bench",
         "eqLabel": "Preacher Curl Bench + EZ Bar",
         "yt": "https://www.youtube.com/watch?v=fIWP-FRFNU0",
-        "ytLabel": "Scott Herman — EZ-Bar Preacher Curl"
+        "ytLabel": "KAGED — EZ-Bar Preacher Curl"
     },
     "db_bicep_curl": {
         "name": "Incline / Standing DB Bicep Curl",
@@ -207,7 +207,7 @@ EXERCISES = {
         "eq": "straight_bar",
         "eqLabel": "Dual Pulley + Straight Bar",
         "yt": "https://www.youtube.com/watch?v=NFzTWp2qpiE",
-        "ytLabel": "Scott Herman — Cable Bicep Curl"
+        "ytLabel": "Fit Father Project — Cable Bicep Curl"
     },
 
     # LEGS
@@ -216,7 +216,7 @@ EXERCISES = {
         "eq": "squat_rack",
         "eqLabel": "Squat Rack + Barbell",
         "yt": "https://www.youtube.com/watch?v=ultWZbUMPL8",
-        "ytLabel": "Alan Thrall — How To Squat"
+        "ytLabel": "CrossFit — How To Squat"
     },
     "leg_press": {
         "name": "Leg Press Machine (Alt: DB Bulgarian Split Squat)",
@@ -244,29 +244,29 @@ EXERCISES = {
         "name": "Kettlebell Goblet Squat",
         "eq": "kettlebell",
         "eqLabel": "Kettlebell",
-        "yt": "https://www.youtube.com/watch?v=MeIiIdhvXT4",
-        "ytLabel": "Scott Herman — Goblet Squat Guide"
+        "yt": "https://www.youtube.com/watch?v=LVqpiSrnNbA",
+        "ytLabel": "OriGym — Kettlebell Goblet Squat"
     },
     "kb_swing": {
         "name": "Kettlebell Swings (Posterior & Conditioning)",
         "eq": "kettlebell",
         "eqLabel": "Kettlebell",
         "yt": "https://www.youtube.com/watch?v=YSxHifyI6s8",
-        "ytLabel": "FitnessBlender — Kettlebell Swing Form"
+        "ytLabel": "Men’s Health — Kettlebell Swing Form"
     },
     "walking_lunges": {
         "name": "Dumbbell Walking Lunges",
         "eq": "dumbbells",
         "eqLabel": "Dumbbells",
-        "yt": "https://www.youtube.com/watch?v=L8fvypPrzzs",
-        "ytLabel": "CrossFit — Walking Lunge Form"
+        "yt": "https://www.youtube.com/watch?v=I_rMQRrwseI",
+        "ytLabel": "Live Lean TV Daily Exercises — Dumbbell Walking Lunge"
     },
     "calf_raise": {
         "name": "Standing Barbell / DB Calf Raise",
         "eq": "weight_plates",
         "eqLabel": "Weight Plates + Dumbbells",
-        "yt": "https://www.youtube.com/watch?v=ORT4oJ_R8Qs",
-        "ytLabel": "Scott Herman — Calf Raise Form"
+        "yt": "https://www.youtube.com/watch?v=wxwY7GXxL4k",
+        "ytLabel": "Bodybuilding.com — Standing Dumbbell Calf Raises"
     },
 
     # CORE, CONDITIONING & MOBILITY
@@ -288,8 +288,8 @@ EXERCISES = {
         "name": "Medicine Ball Russian Twists",
         "eq": "medicine_ball",
         "eqLabel": "Medicine Ball",
-        "yt": "https://www.youtube.com/watch?v=wkD8rjkodUI",
-        "ytLabel": "Scott Herman — Russian Twist"
+        "yt": "https://www.youtube.com/watch?v=rqjslVSWLYI",
+        "ytLabel": "OriGym — Medicine Ball Russian Twist"
     },
     "treadmill_incline": {
         "name": "Treadmill Incline Walk (10–12% Incline)",
