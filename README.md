@@ -1,4 +1,4 @@
-# 🏋️ 59-Day Gym & Aesthetic Transformation Tracker
+# 🏋️ 59-Day Gym & Aesthetic Transformation Tracker 
 
 A daily progressive gym workout, equipment visual guide, and PG-friendly nutrition tracker designed to build a lean, aesthetic physique from **January 1, 2027 to February 28, 2027** (59 days / 2 months).
 
